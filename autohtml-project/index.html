@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Autovault — premium car wash & detailing. Eco-friendly washes, advanced cleaning technology and competitive pricing in Toronto, Canada." />
+  <title>Autovault — Premium Car Wash & Detailing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+  <script>
+    /* gate entrance animations on JS so content never stays hidden */
+    document.documentElement.className += " has-js";
+  </script>
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <a class="topbar__item" href="tel:+12505550199">
+          <span class="topbar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+          </span>
+          <span class="topbar__text">
+            <strong>Call Us Now</strong>
+            <span>+1 250 555 0199</span>
+          </span>
+        </a>
+        <a class="topbar__item" href="mailto:Autovault@gmail.com">
+          <span class="topbar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.4 8-5.4H4l8 5.4ZM4 8.6V17h16V8.6l-7.4 5a1 1 0 0 1-1.2 0L4 8.6Z"/></svg>
+          </span>
+          <span class="topbar__text">
+            <strong>Send Us Email</strong>
+            <span>Autovault@gmail.com</span>
+          </span>
+        </a>
+        <div class="topbar__item">
+          <span class="topbar__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+          </span>
+          <span class="topbar__text">
+            <strong>Our Location</strong>
+            <span>M5T 2L9 Toronto, Canada</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="container nav__inner">
+        <a class="nav__logo" href="#home" aria-label="Autovault home">
+          <img src="image-autovault0.png" alt="Autovault" />
+        </a>
+
+        <div class="nav__menu" id="navMenu">
+          <button class="nav__close" id="navClose" type="button" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6.4 19 5 17.6 10.6 12 5 6.4 6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4Z"/></svg>
+          </button>
+          <ul class="nav__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="nav__actions">
+          <a href="#contact" class="btn btn--primary nav__cta">
+            Add Car
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5Z"/></svg>
+          </a>
+          <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__bg" style="background-image:url('container-home-wash-onepage-autovault1.png')"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-anim>Premium Car Wash & Detailing</p>
+          <h1 class="hero__title" data-anim>
+            Clean with Our Sparkle <span class="accent-underline">Car</span> Shine Wash
+          </h1>
+          <p class="hero__text" data-anim>
+            Welcome to Autovault where innovation drives every journey. Discover a
+            range of services designed to elevate your driving experience.
+          </p>
+          <div class="hero__actions" data-anim>
+            <a href="#contact" class="btn btn--primary btn--lg">Get Started Now</a>
+            <a href="#services" class="btn btn--ghost btn--lg">Our Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div class="about__media" data-anim>
+          <img src="image2.png" alt="Professional washing a car wheel" />
+        </div>
+        <div class="about__content">
+          <span class="badge" data-anim>About Us</span>
+          <h2 class="section-title section-title--light" data-anim>
+            Get Your Shine On Visit Our <span class="accent-underline">Car</span> Wash Today
+          </h2>
+          <p class="about__text" data-anim>
+            Welcome to Autovault where your car's shine is our passion! We believe
+            a clean car is more than just a shiny exterior — it's a reflection of
+            pride, care, and attention to detail. Established in 1999, our mission
+            has always been simple: to provide the best car wash experience with
+            exceptional service, cutting-edge technology, and eco-friendly practices.
+          </p>
+          <div class="about__cta" data-anim>
+            <a href="#contact" class="btn btn--primary btn--lg">Get Started Now</a>
+            <div class="about__call">
+              <span>Call for booking</span>
+              <a href="tel:+12505550199">+1 250 555 0199</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="section why">
+      <div class="container">
+        <div class="section-head" data-anim>
+          <span class="badge badge--center">Why Choose Us</span>
+          <h2 class="section-title">Why Choose <span class="accent-underline">Us</span></h2>
+        </div>
+        <div class="why__grid">
+          <article class="why-card" data-anim>
+            <span class="why-card__icon"><img src="image3.svg" alt="" /></span>
+            <h3>Eco-Friendly Washes</h3>
+            <p>Water-saving systems and biodegradable products keep your car and the planet clean.</p>
+          </article>
+          <article class="why-card" data-anim>
+            <span class="why-card__icon"><img src="image4.svg" alt="" /></span>
+            <h3>Cleaning Technology</h3>
+            <p>Advanced equipment delivers a flawless finish on every panel, every time.</p>
+          </article>
+          <article class="why-card why-card--dark" data-anim>
+            <span class="why-card__icon"><img src="image5.svg" alt="" /></span>
+            <h3>Competitive Pricing</h3>
+            <p>Premium detailing at fair prices, with flexible plans for every type of car.</p>
+          </article>
+          <article class="why-card" data-anim>
+            <span class="why-card__icon"><img src="image6.svg" alt="" /></span>
+            <h3>24/7 Support</h3>
+            <p>Our friendly team is always ready to help you book and answer questions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head section-head--row" data-anim>
+          <div>
+            <span class="badge">Our Service</span>
+            <h2 class="section-title">Our Washing <span class="accent-underline">Service</span></h2>
+          </div>
+          <a href="#pricing" class="btn btn--outline">See All Services</a>
+        </div>
+        <div class="services__grid">
+          <article class="service-card" data-anim>
+            <div class="service-card__media">
+              <img src="image7.png" alt="Exterior detailing" />
+            </div>
+            <div class="service-card__body">
+              <h3>Exterior Detailing</h3>
+              <p>Exterior cleaning with soap and water, followed by a rinse and a careful air dry.</p>
+              <a href="#contact" class="link-arrow">Book Now
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5Z"/></svg>
+              </a>
+            </div>
+          </article>
+          <article class="service-card" data-anim>
+            <div class="service-card__media">
+              <img src="image8.png" alt="The supreme wash" />
+            </div>
+            <div class="service-card__body">
+              <h3>The Supreme Wash</h3>
+              <p>A deep clean inside and out, restoring that fresh-from-the-showroom feel.</p>
+              <a href="#contact" class="link-arrow">Book Now
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5Z"/></svg>
+              </a>
+            </div>
+          </article>
+          <article class="service-card" data-anim>
+            <div class="service-card__media">
+              <img src="image9.png" alt="Sparkle shine wash" />
+            </div>
+            <div class="service-card__body">
+              <h3>Sparkle Shine Wash</h3>
+              <p>Premium polish and wax for a long-lasting, mirror-bright sparkle shine.</p>
+              <a href="#contact" class="link-arrow">Book Now
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5Z"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head" data-anim>
+          <span class="badge badge--center">Pricing</span>
+          <h2 class="section-title">Choose the Perfect <span class="accent-underline">Plan</span></h2>
+        </div>
+
+        <div class="pricing__tabs" data-anim>
+          <button class="car-tab is-active" type="button">
+            <img src="image10.svg" alt="" /><span>Hatchback</span>
+          </button>
+          <button class="car-tab" type="button">
+            <img src="image11.svg" alt="" /><span>Minivan</span>
+          </button>
+          <button class="car-tab" type="button">
+            <img src="image12.svg" alt="" /><span>Regular Size Car</span>
+          </button>
+          <button class="car-tab" type="button">
+            <img src="image13.svg" alt="" /><span>Sedans</span>
+          </button>
+          <button class="car-tab" type="button">
+            <img src="image14.svg" alt="" /><span>Convertible</span>
+          </button>
+          <button class="car-tab" type="button">
+            <img src="image15.svg" alt="" /><span>Sports Car</span>
+          </button>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="price-card" data-anim>
+            <h3 class="price-card__name">Basic Wash</h3>
+            <p class="price-card__price"><strong>$19.00</strong><span>/month</span></p>
+            <p class="price-card__tag">Perfect to get started</p>
+            <a href="#contact" class="btn btn--outline btn--block">Choose Plan</a>
+            <ul class="price-card__list">
+              <li>Exterior Wash</li>
+              <li>Spot-Free Rinse</li>
+              <li>Towel Dry</li>
+              <li>Interior Vacuum</li>
+            </ul>
+          </article>
+
+          <article class="price-card price-card--featured" data-anim>
+            <span class="price-card__badge">Most Popular</span>
+            <h3 class="price-card__name">Premium Wash</h3>
+            <p class="price-card__price"><strong>$59.00</strong><span>/month</span></p>
+            <p class="price-card__tag">Best value for your car</p>
+            <a href="#contact" class="btn btn--primary btn--block">Choose Plan</a>
+            <ul class="price-card__list">
+              <li>Exterior Wash</li>
+              <li>Spot-Free Rinse</li>
+              <li>Towel Dry</li>
+              <li>Interior Vacuum</li>
+              <li>Air Freshener</li>
+            </ul>
+          </article>
+
+          <article class="price-card" data-anim>
+            <h3 class="price-card__name">Deluxe Wash</h3>
+            <p class="price-card__price"><strong>$29.00</strong><span>/month</span></p>
+            <p class="price-card__tag">Perfect to get started</p>
+            <a href="#contact" class="btn btn--outline btn--block">Choose Plan</a>
+            <ul class="price-card__list">
+              <li>Exterior Wash</li>
+              <li>Spot-Free Rinse</li>
+              <li>Towel Dry</li>
+              <li>Interior Vacuum</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATISTICS ============ -->
+    <section class="section stats">
+      <div class="stats__bg" style="background-image:url('container-home-wash-onepage-autovault6.png')"></div>
+      <div class="container stats__inner">
+        <div class="stats__media" data-anim>
+          <img src="image29.png" alt="Car wash professional at work" />
+        </div>
+        <div class="stats__content">
+          <span class="badge" data-anim>Our Statistics</span>
+          <h2 class="section-title section-title--light" data-anim>
+            Countdown to Savings — Exclusive <span class="accent-underline">Car</span> Deals
+          </h2>
+          <p class="stats__text" data-anim>
+            Our team of dedicated professionals understands that every vehicle is
+            unique, and we treat each car with the same level of care as if it
+            were our own.
+          </p>
+          <div class="stats__grid">
+            <div class="stat-box" data-anim>
+              <p class="stat-box__num"><span data-count="320">0</span>M</p>
+              <p class="stat-box__label">Cars Washed</p>
+            </div>
+            <div class="stat-box" data-anim>
+              <p class="stat-box__num"><span data-count="5500">0</span>+</p>
+              <p class="stat-box__label">Happy Reviews</p>
+            </div>
+            <div class="stat-box" data-anim>
+              <p class="stat-box__num"><span data-count="350">0</span>M</p>
+              <p class="stat-box__label">Verified Users</p>
+            </div>
+            <div class="stat-box" data-anim>
+              <p class="stat-box__num"><span data-count="10">0</span>M</p>
+              <p class="stat-box__label">Visitors Per Day</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERS ============ -->
+    <section class="section partners">
+      <div class="container">
+        <div class="section-head" data-anim>
+          <span class="badge badge--center">Partners</span>
+          <h2 class="section-title">Our Premium <span class="accent-underline">Company</span></h2>
+        </div>
+        <div class="partners__grid" data-anim>
+          <div class="partner"><img src="container77.svg" alt="Partner logo" /></div>
+          <div class="partner"><img src="image-home-wash-onepage-autovault0.svg" alt="Partner logo" /></div>
+          <div class="partner"><img src="container81.svg" alt="Partner logo" /></div>
+          <div class="partner"><img src="mask-group0.svg" alt="Partner logo" /></div>
+          <div class="partner"><img src="group-20.svg" alt="Partner logo" /></div>
+          <div class="partner"><img src="image-home-wash-onepage-autovault1.svg" alt="Partner logo" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head" data-anim>
+          <span class="badge badge--center">Our Project</span>
+          <h2 class="section-title">Car Washing <span class="accent-underline">Project</span></h2>
+        </div>
+        <div class="projects__grid">
+          <a class="project" href="#" data-anim><img src="image-170.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-190.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-180.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-171.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-191.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-181.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-172.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-192.png" alt="Car washing project" /></a>
+          <a class="project" href="#" data-anim><img src="image-182.png" alt="Car washing project" /></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials">
+      <div class="testimonials__bg" style="background-image:url('container89.png')"></div>
+      <div class="container testimonials__inner">
+        <div class="testimonials__intro" data-anim>
+          <span class="badge">Testimonial</span>
+          <h2 class="section-title section-title--light">
+            Trusted From Over <span class="accent-underline">2500+</span> Customers
+          </h2>
+          <div class="testimonials__photo">
+            <img src="image30.png" alt="Happy Autovault customer" />
+          </div>
+        </div>
+
+        <div class="testimonials__slider" data-anim>
+          <div class="testimonial-viewport">
+            <div class="testimonial-track" id="testimonialTrack">
+            <figure class="testimonial">
+              <span class="testimonial__quote">&ldquo;</span>
+              <blockquote>Autovault made my car look brand new. The team was professional, fast and genuinely cared about the details.</blockquote>
+              <figcaption>
+                <strong>Masahiro Moro</strong>
+                <span>CEO of Mazda</span>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <span class="testimonial__quote">&ldquo;</span>
+              <blockquote>Innovation drives every visit. Discover a service that truly elevates your driving experience — highly recommended.</blockquote>
+              <figcaption>
+                <strong>Sarah Martinez</strong>
+                <span>CEO of Apex</span>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <span class="testimonial__quote">&ldquo;</span>
+              <blockquote>Every vehicle is treated with care. The finish on my car was flawless and the booking process was effortless.</blockquote>
+              <figcaption>
+                <strong>Michael Dam</strong>
+                <span>CEO of Car Fashion</span>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <span class="testimonial__quote">&ldquo;</span>
+              <blockquote>From eco-friendly products to cutting-edge technology, Autovault sets the standard for premium detailing.</blockquote>
+              <figcaption>
+                <strong>Gernot Dollner</strong>
+                <span>CEO of Audi</span>
+              </figcaption>
+            </figure>
+            </div>
+          </div>
+          <div class="testimonials__controls">
+            <button class="slider-btn" id="prevTestimonial" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 12H6.8l4.6-4.6L10 6l-7 7 7 7 1.4-1.4L6.8 14H19Z"/></svg>
+            </button>
+            <button class="slider-btn" id="nextTestimonial" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5Z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="section team">
+      <div class="container">
+        <div class="section-head" data-anim>
+          <span class="badge badge--center">Our Team</span>
+          <h2 class="section-title">Let's Meet Our <span class="accent-underline">Expert</span></h2>
+        </div>
+        <div class="team__grid">
+          <article class="team-card" data-anim>
+            <div class="team-card__media"><img src="image32.png" alt="Amelia Scot" /></div>
+            <div class="team-card__body">
+              <h3>Amelia Scot</h3>
+              <p>Office Executive</p>
+            </div>
+          </article>
+          <article class="team-card" data-anim>
+            <div class="team-card__media"><img src="image33.png" alt="Michael Roy" /></div>
+            <div class="team-card__body">
+              <h3>Michael Roy</h3>
+              <p>Manager</p>
+            </div>
+          </article>
+          <article class="team-card" data-anim>
+            <div class="team-card__media"><img src="image34.png" alt="Emma Elizabeth" /></div>
+            <div class="team-card__body">
+              <h3>Emma Elizabeth</h3>
+              <p>Office Executive</p>
+            </div>
+          </article>
+          <article class="team-card" data-anim>
+            <div class="team-card__media"><img src="image35.png" alt="Sarah Martinez" /></div>
+            <div class="team-card__body">
+              <h3>Sarah Martinez</h3>
+              <p>Detailing Specialist</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__form-wrap" data-anim>
+          <h2 class="section-title">Get In Touch</h2>
+          <form class="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" />
+            </div>
+            <div class="field">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" />
+            </div>
+            <div class="field">
+              <span class="field__label">Car Type</span>
+              <div class="radio-grid">
+                <label class="radio"><input type="radio" name="car" checked /><span>Hatchback</span></label>
+                <label class="radio"><input type="radio" name="car" /><span>Minivan</span></label>
+                <label class="radio"><input type="radio" name="car" /><span>Sedan</span></label>
+                <label class="radio"><input type="radio" name="car" /><span>Regular</span></label>
+                <label class="radio"><input type="radio" name="car" /><span>Convertible</span></label>
+                <label class="radio"><input type="radio" name="car" /><span>Sports Car</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Type your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block btn--lg">Send Message</button>
+          </form>
+        </div>
+
+        <div class="contact__info" data-anim>
+          <div class="contact__map">
+            <img src="map0.png" alt="Autovault location map" />
+          </div>
+          <ul class="contact__details">
+            <li>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1Z"/></svg>
+              </span>
+              <span>(740) 990-1023, (740) 990-1023</span>
+            </li>
+            <li>
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+              </span>
+              <span>1949 W. Central Ave, Suite C, Delaware, OH 43015</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="image-autovault0.png" alt="Autovault" class="footer__logo" />
+        <p>Premium car wash and detailing built on care, technology and eco-friendly practices since 1999.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Corporate</h4>
+        <ul>
+          <li><a href="#about">History</a></li>
+          <li><a href="#about">Awards</a></li>
+          <li><a href="#projects">Vehicle History</a></li>
+          <li><a href="#about">Networks</a></li>
+          <li><a href="#about">Affiliates</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#contact">Get In Touch</a></li>
+          <li><a href="#services">Car Reviews</a></li>
+          <li><a href="#why">Maintenance Tips</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact Us</h4>
+        <ul class="footer__contact">
+          <li><a href="tel:+12505550199">+1 250 555 0199</a></li>
+          <li><a href="mailto:Autovault@gmail.com">Autovault@gmail.com</a></li>
+          <li>M5T 2L9 Toronto, Canada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2026 All Rights Reserved by Autovault.</p>
+        <div class="footer__social">
+          <span>Follow Us On:</span>
+          <a href="#" aria-label="Facebook"><img src="icon7.svg" alt="" /></a>
+          <a href="#" aria-label="Twitter"><img src="icon8.svg" alt="" /></a>
+          <a href="#" aria-label="Instagram"><img src="icon9.svg" alt="" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 5 5 12l1.4 1.4L11 8.8V19h2V8.8l4.6 4.6L19 12Z"/></svg>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
